@@ -1,0 +1,10 @@
+.DS_Store
+/.build
+/.swiftpm
+/dist
+/Packages
+*.xcodeproj
+xcuserdata/
+DerivedData/
+Package.resolved
+/config.mk

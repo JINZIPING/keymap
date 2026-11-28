@@ -1,0 +1,12 @@
+# Copy to config.mk (ignored by git) to set local build options.
+#
+# Signing with a stable certificate lets macOS keep the Accessibility permission
+# across rebuilds. List your identities with:
+#   security find-identity -v -p codesigning
+# Use the quoted name or the 40-character SHA-1. See README → "Keep the permission
+# across rebuilds" for creating a free self-signed certificate.
+#
+# SIGN_IDENTITY = Apple Development: Your Name (TEAMID)
+
+# Install location (default: ~/.local/bin)
+# PREFIX = /usr/local
